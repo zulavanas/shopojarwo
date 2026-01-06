@@ -1,0 +1,349 @@
+/* ------------------------------
+   GLOBAL
+--------------------------------*/
+body {
+    font-family: 'Nunito', sans-serif;
+    color: #5b4a6e;
+}
+
+/* ------------------------------
+   HEADER
+--------------------------------*/
+.header {
+    border: 1px solid #e6d8f2;
+    padding: 20px;
+}
+
+.logo {
+    float: left;
+    margin: 0;
+}
+
+.menu {
+    float: right;
+    list-style: none;
+    margin: 0;
+}
+
+.menu li {
+    display: inline-block;
+    margin-left: 20px;
+    color: #7a5fa0;
+}
+
+.menu li a:hover {
+    color: #bfa86a;
+}
+
+/* Menghapus float agar header menyesuaikan tinggi */
+.header::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ------------------------------
+   BANNER
+--------------------------------*/
+.banner {
+    background-image:
+        linear-gradient(
+            rgba(111, 85, 143, 0.6),
+            rgba(111, 85, 143, 0.6)
+        ),
+        url("/assets/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 240px;
+    margin: 20px 0;
+    border: 2px solid #e6d8f2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner h2 {
+    color: #e6d8f2;
+}
+
+.banner p {
+    color: #8a77a6;
+}
+
+/* ------------------------------
+   SIDEBAR
+--------------------------------*/
+.sidebar {
+    width: 20%;
+    float: left;
+    border: 1px solid #e6d8f2;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.sidebar h3 {
+    color: #7a5fa0;
+}
+
+/* ------------------------------
+   CONTENT / PRODUK
+--------------------------------*/
+.content {
+    width: 75%;
+    float: right;
+}
+.product {
+    width: 22%;
+    float: left;
+    margin-right: 4%;
+    border: 1px solid #eadff3;
+    padding: 15px;
+    box-sizing: border-box;
+}
+/* Hilangkan margin pada produk terakhir */
+.product:nth-child(4n) {
+    margin-right: 0;
+}
+.product:hover {
+    box-shadow: 0 0 10px rgba(122, 95, 160, 0.15); /*memberi bayangan pada box produk*/
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+.product img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product p {
+    font-size: 14px;
+    color: #6f6282;
+}
+
+.product h4 {
+    color: #7a5fa0;
+}
+
+.product h3 {
+    margin-bottom: 40px;
+}
+
+.product-section h3{
+    margin-bottom: 15px;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+.footer {
+    clear: both;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f4eef9;
+    text-align: center;
+    border: 1px solid #e6d8f2;
+}
+
+/* ------------------------------
+   BUTTON
+--------------------------------*/
+
+.btn {
+    display: block;
+    margin-top: 10px;
+    padding: 8px;
+    background-color: #cbb7dd;
+    color: #5b4a6e;
+    text-align: center;
+    border-radius: 5px;
+}
+.btn:hover {
+    background-color: #efe3b5;
+    color: #5b4a6e;
+}
+
+/* Layout 2 kolom */
+.contact-info,
+.contact-form {
+    width: 42%;
+    float: left;
+    border: 1px solid #999;
+    padding: 20px;
+    box-sizing: border-box;
+}
+/* Jarak antar kolom */
+.contact-info {
+    margin-right: 4%;
+}
+/* Form */
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+/* Tombol */
+.contact-form button {
+    padding: 10px 20px;
+    border: none;
+    background: #6f558f;
+    color: #fff;
+    cursor: pointer;
+}
+.contact-form button:hover {
+    background: #555;
+}
+
+.container::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* ------------------------------
+   HOME SECTION
+--------------------------------*/
+.home {
+    background: linear-gradient(135deg, #f1e9f8, #faf4df);
+    padding: 60px 20px;
+    text-align: center;
+    border: 1px solid #e6d8f2;
+}
+
+.home-text h1 {
+    font-size: 36px;
+    color: #6f558f;
+    margin-bottom: 15px;
+}
+
+.home-text p {
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto 25px;
+    color: #6f6282;
+    line-height: 1.6;
+}
+
+.home-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #6f558f;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-btn:hover {
+    background-color: #bfa86a;
+}
+
+/* ------------------------------
+   HIGHLIGHT SECTION
+--------------------------------*/
+.highlight {
+    margin: 40px 0;
+}
+
+.highlight-box {
+    width: 30%;
+    float: left;
+    margin-right: 5%;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #eadff3;
+    box-sizing: border-box;
+}
+
+.highlight-box:last-child {
+    margin-right: 0;
+}
+
+.highlight-box h3 {
+    color: #7a5fa0;
+    margin-bottom: 10px;
+}
+
+.highlight-box p {
+    font-size: 14px;
+    color: #6f6282;
+}
+
+/* Clear float */
+.product-list::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-info
+    .contact-form {
+        width: 100%;
+        float: none;
+        margin-bottom: 20px;
+    }
+
+    .home-text h1 {
+        font-size: 28px;
+    }
+}
+
+/* PRICE */
+.price {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 14px;
+}
+/* BADGE */
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #6f558f;
+    color: white;
+    padding: 5px 8px;
+    font-size: 12px;
+}
+
+.badge.best {
+    background: #27ae60;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.store-name {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 12px;
+    color: #6f558f;
+    font-family: Arial, sans-serif;
+}
